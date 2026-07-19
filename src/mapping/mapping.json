@@ -1,0 +1,122 @@
+[
+  {
+    "fieldId": "articleTitle",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.091, "y": 0.147, "width": 0.689, "height": 0.07 }
+  },
+  {
+    "fieldId": "journalIssue",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.091, "y": 0.038, "width": 0.45, "height": 0.02 }
+  },
+  {
+    "fieldId": "doi",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.091, "y": 0.05, "width": 0.256, "height": 0.018 }
+  },
+  {
+    "fieldId": "leadAuthor",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.091, "y": 0.226, "width": 0.741, "height": 0.028 }
+  },
+  {
+    "fieldId": "correspondingAuthor",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.092, "y": 0.27, "width": 0.2, "height": 0.045 }
+  },
+  {
+    "fieldId": "abstractSummary",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.306, "y": 0.277, "width": 0.573, "height": 0.338 }
+  },
+  {
+    "fieldId": "keywords",
+    "page": 1,
+    "section": "Front Matter",
+    "bounds": { "x": 0.306, "y": 0.613, "width": 0.576, "height": 0.036 }
+  },
+  {
+    "fieldId": "introductionFocus",
+    "page": 1,
+    "section": "Research Design",
+    "bounds": { "x": 0.296, "y": 0.675, "width": 0.607, "height": 0.128 }
+  },
+  {
+    "fieldId": "methodologySection",
+    "page": 3,
+    "section": "Research Design",
+    "bounds": { "x": 0.194, "y": 0.151, "width": 0.25, "height": 0.035 }
+  },
+  {
+    "fieldId": "searchStrategy",
+    "page": 3,
+    "section": "Research Design",
+    "bounds": { "x": 0.194, "y": 0.171, "width": 0.613, "height": 0.322 }
+  },
+  {
+    "fieldId": "timeframe",
+    "page": 1,
+    "section": "Research Design",
+    "bounds": { "x": 0.306, "y": 0.368, "width": 0.56, "height": 0.021 }
+  },
+  {
+    "fieldId": "corpusSize",
+    "page": 3,
+    "section": "Research Design",
+    "bounds": { "x": 0.194, "y": 0.651, "width": 0.613, "height": 0.025 }
+  },
+  {
+    "fieldId": "selectedPapers",
+    "page": 1,
+    "section": "Research Design",
+    "bounds": { "x": 0.306, "y": 0.383, "width": 0.564, "height": 0.021 }
+  },
+  {
+    "fieldId": "publicationTrend",
+    "page": 6,
+    "section": "Findings",
+    "bounds": { "x": 0.12, "y": 0.08, "width": 0.7, "height": 0.28 }
+  },
+  {
+    "fieldId": "citationsByYear",
+    "page": 6,
+    "section": "Findings",
+    "bounds": { "x": 0.12, "y": 0.37, "width": 0.7, "height": 0.21 }
+  },
+  {
+    "fieldId": "topCountries",
+    "page": 6,
+    "section": "Findings",
+    "bounds": { "x": 0.12, "y": 0.6, "width": 0.7, "height": 0.32 }
+  },
+  {
+    "fieldId": "methodComplementarity",
+    "page": 18,
+    "section": "Findings",
+    "bounds": { "x": 0.194, "y": 0.099, "width": 0.613, "height": 0.126 }
+  },
+  {
+    "fieldId": "practicalImplications",
+    "page": 20,
+    "section": "Closing",
+    "bounds": { "x": 0.194, "y": 0.232, "width": 0.613, "height": 0.233 }
+  },
+  {
+    "fieldId": "studyLimitations",
+    "page": 20,
+    "section": "Closing",
+    "bounds": { "x": 0.194, "y": 0.482, "width": 0.613, "height": 0.2 }
+  },
+  {
+    "fieldId": "funding",
+    "page": 21,
+    "section": "Closing",
+    "bounds": { "x": 0.194, "y": 0.277, "width": 0.4, "height": 0.035 }
+  }
+]
